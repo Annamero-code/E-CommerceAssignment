@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1440px] px-2 sm:px-3 md:px-4;
+  }
+}
